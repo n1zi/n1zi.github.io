@@ -1,1 +1,1 @@
-Redirects to https://nissyyy.vercel.app
+Redirects to https://nissy.veraks.site
